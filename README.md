@@ -1,8 +1,8 @@
-# 👋 Hi, I'm Hamdi Shehab
+# 👋 Hi, I'm Hamdi Elsayed Ahmed Hussein
 
 🎓 **Computer Science Student**  
 📍 Faculty of Computers & Information — Kafr El Sheikh University  
-📅 Expected Graduation: 2027  
+📅 Expected Graduation: 2026  
 
 ---
 
@@ -48,8 +48,8 @@ As part of my CS degree, I’m learning:
 
 ## 📫 Contact
 
-- **Email:** hamdishehab@gmail.com  
-- **LinkedIn:** linkedin.com/in/hamdishehab  
+- **Email:** hamdy_1069a@fci.kfs.edu.eg 
+- **LinkedIn:** linkedin.com/in/7amdishehab  
 
 ---
 
